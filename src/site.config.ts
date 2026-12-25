@@ -2,8 +2,8 @@
 export const site = {
   /** Volledige URL zonder slash op het einde (nodig voor sitemap en canonical links) */
   url: 'https://verlindenboombeheer.be',
-  /** workers.dev-adres van de Worker (toont altijd de volledige website). Invullen zodra de Worker gekoppeld is; leeg = klikronde op GitHub wordt overgeslagen */
-  previewUrl: '',
+  /** workers.dev-adres van de Worker: toont altijd de volledige website, ook in maintenance mode */
+  previewUrl: 'https://verlinden-boombeheer.nick-c6f.workers.dev',
   /** Bij de livegang op true zetten: dan test de klikronde het echte domein */
   live: false,
 
