@@ -13,10 +13,10 @@
 	},
 	"observability": {
 		"enabled": true
-	}
-	// Eens de site live mag:
-	// "routes": [
-	//   { "pattern": "verlindenboombeheer.be", "custom_domain": true },
-	//   { "pattern": "www.verlindenboombeheer.be", "custom_domain": true }
-	// ]
+	},
+	"workers_dev": true,
+	"routes": [
+		{ "pattern": "verlindenboombeheer.be", "custom_domain": true },
+		{ "pattern": "www.verlindenboombeheer.be", "custom_domain": true }
+	]
 }

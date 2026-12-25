@@ -5,7 +5,7 @@ export const site = {
   /** workers.dev-adres van de Worker: toont altijd de volledige website, ook in maintenance mode */
   previewUrl: 'https://verlinden-boombeheer.nick-c6f.workers.dev',
   /** Bij de livegang op true zetten: dan test de klikronde het echte domein */
-  live: false,
+  live: true,
 
   /**
    * MAINTENANCE MODE

@@ -30,11 +30,9 @@ De tekst van het bericht staat in hetzelfde bestand bij `onderhoud`. workers.dev
 
 Geen contactformulier: bezoekers bellen of mailen. De mail loopt via Microsoft 365: mailrecords in de DNS nooit wijzigen.
 
-## Bij de livegang
+## Live
 
-1. `live: true` in `src/site.config.ts`.
-2. Domein en www als custom domain op de Worker, oude A-records weg, mailrecords laten staan.
-3. Always Use HTTPS en Cloudflare Web Analytics aan.
+Live sinds 25 december 2026, met maintenance mode aan. In die stand test de klikronde de volledige site op workers.dev en het bericht op het echte domein.
 
 ## Controleren
 
