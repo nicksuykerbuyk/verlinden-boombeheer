@@ -1,0 +1,21 @@
+order: 2
+title: "Tomografie"
+headline: "Tomografie"
+description: "Vragen over de breukvastheid van een boom? Een tomograaftest is een vorm van nader boomonderzoek, uitgevoerd met een PiCUS geluidstomograaf."
+blocks:
+  - title: "Tomografie"
+    vlak: wit
+    text: |-
+      <p>Mechanische gebreken kunnen niet altijd met zekerheid vastgesteld worden tijdens een <a href="/diensten/boomveiligheidscontrole/">visuele controle</a>. Zijn er vragen over de <strong>breukvastheid</strong> dan kan er een tomograaftest uitgevoerd worden. Een tomograaftest is een vorm van <strong>nader boomonderzoek</strong>. Meten is weten!</p>
+    image:
+      src: ../../assets/fotos/tomograaf.jpg
+      alt: "Man voert een meting uit aan een boomstam met een laptop ernaast"
+  - title: "Geluidstomograaf"
+    vlak: zand
+    text: |-
+      <p>Met een <strong>PiCUS© geluidstomograaf</strong> wordt de boom onderzocht door middel van geluidsgolven. De geometrie van de boom wordt heel accuraat ingemeten. Verschillende sensoren worden op de stam geplaatst en registreren de snelheid van een geluidsimpuls doorheen het hout. Door deze snelheden te vergelijken bepalen we de toestand van het hout en de aanwezigheid van holtes, verzwakkingen of rot. Het model berekent hieruit de breukgevoeligheid van de stam op de meethoogte. Een ruime kennis van de onderzoeker blijft noodzakelijk om de gegevens te interpreteren en de juiste conclusies te trekken.</p>
+      <p>Op basis daarvan krijgt de boom een veiligheidsanalyse en advies naar veilige hoogte.</p>
+    image:
+      src: ../../assets/fotos/tomogram.jpg
+      alt: "Kleurenbeeld van de doorsnede van een stam, gemaakt met een geluidstomograaf"
+cta: "Een nader boomonderzoek laten uitvoeren? Neem contact op met Verlinden Boombeheer!"

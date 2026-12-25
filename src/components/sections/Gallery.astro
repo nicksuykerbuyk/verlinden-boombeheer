@@ -10,14 +10,14 @@ interface Props {
 }
 
 const { images } = Astro.props;
-const large = await Promise.all(images.map((i) => getImage({ src: i.src, width: 1200, format: 'webp' })));
+const large = await Promise.all(images.map((i) => getImage({ src: i.src, width: Math.min(1200, i.src.width), format: 'webp' })));
 ---
 
 <ul class="gallery">
   {images.map((img, i) => (
     <li>
       <a href={large[i].src} data-gallery-item data-alt={img.alt}>
-        <Picture src={img.src} alt={img.alt} widths={[300, 480, 640]} sizes="(max-width: 600px) 50vw, 280px" formats={['avif', 'webp']} />
+        <Picture src={img.src} alt={img.alt} widths={[Math.min(300, img.src.width), Math.min(640, img.src.width)]} sizes="(max-width: 600px) 50vw, 280px" formats={['avif', 'webp']} />
       </a>
     </li>
   ))}

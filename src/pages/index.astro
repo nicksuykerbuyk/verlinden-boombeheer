@@ -1,20 +1,100 @@
 ---
-/**
- * Homepage: wordt per klant volledig zelf gebouwd.
- * Dit is enkel een tijdelijke plaatshouder zodat de starter bouwt.
- */
+import { Picture } from 'astro:assets';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import ContactBlock from '../components/sections/ContactBlock.astro';
+import Hero from '../components/sections/Hero.astro';
+import DienstenGrid from '../components/sections/DienstenGrid.astro';
+import OverVerlinden from '../components/sections/OverVerlinden.astro';
+import vetcert from '../assets/vetcert.png';
+import ett from '../assets/ett.png';
+import zonlicht from '../assets/fotos/zonlicht.jpg';
+
+const links = [
+  'http://inverde.be/', 'http://pclt.be/', 'https://www.natuurenbos.be/', 'https://www.inbo.be/',
+  'https://www.eac-arboriculture.com/', 'https://www.bomenbeterbeheren.org/', 'https://www.baas-isa.be/',
+];
 ---
 
-<BaseLayout noindex>
-  <section class="section">
-    <div class="container container--narrow stack">
-      <p class="eyebrow">Billie Branding starter</p>
-      <h1>Hier komt de homepage</h1>
-      <p>Deze pagina wordt per klant op maat gebouwd.</p>
+<BaseLayout>
+  <Hero title="Verlinden Boombeheer: advies, beheer en onderzoek" button="Bericht sturen" certificaten groot />
+
+  <section class="citaat">
+    <blockquote class="container container--narrow">
+      <p>“Een veteraanboom is meer dan een oude boom. Het is een thuis voor een weelde van planten, dieren en micro-organismen die bijdragen aan de levensduur van de boom.”</p>
+      <footer>Neville Fay</footer>
+    </blockquote>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container stack">
+      <h2 class="midden">Diensten</h2>
+      <DienstenGrid kop="h3" />
     </div>
   </section>
 
-  <ContactBlock />
+  <section class="section">
+    <div class="container">
+      <div class="intro">
+        <h2>Over Verlinden Boombeheer</h2>
+        <p>Verlinden Boombeheer is een gecertificeerd advies- en onderzoeksbureau voor boombeheer (European Tree Technician/ETT).</p>
+      </div>
+      <ul class="troeven">
+        <li>Door studie en ervaring adviseren wij u in het beheren van uw bomen.</li>
+        <li><a href="/diensten/boomveiligheidscontrole/">Boomveiligheidscontrole</a> met een oog voor detail!</li>
+        <li><a href="/diensten/tomografie/">Boomonderzoek</a> wordt accuraat uitgevoerd met de nieuwste toestellen en opgeleide medewerkers.</li>
+        <li>Voor een beheer op langere termijn maken we een <a href="/diensten/beheerplannen/">boomplan</a> op.</li>
+        <li>Als consultant veteraanbomen zijn wij gespecialiseerd in het <a href="/diensten/erfgoed/">beheren van veteraanbomen</a> (VETcert).</li>
+        <li>Buiten onze adviserende rol zorgen wij ook voor de <a href="/diensten/snoei-en-verzorging/">uitvoering van de beheersmaatregelen</a>. Snoei is de meest voorkomende beheersmaatregel.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--alt"><OverVerlinden /></section>
+
+  <section class="section">
+    <div class="container twee">
+      <div class="cert">
+        <Picture src={vetcert} alt="VETcert, Certified Veteran Tree Specialist" formats={['webp']} />
+        <Picture src={ett} alt="European Tree Technician (EAC)" formats={['webp']} />
+      </div>
+      <div class="prose">
+        <h2>Kwaliteitscertificaten</h2>
+        <p>U ziet het: stabiliteit, breukvastheid en verdichting zijn geen onbekenden meer voor ons. Meten is weten!</p>
+        <p>Door de kwaliteitscertificaten European Tree Technician en <a href="https://www.vetcert.eu/" target="_blank" rel="noopener">VETcert</a> hebt u de meeste garantie op een grondige kennis binnen het bedrijf. We volgen voortdurend opleidingen om onze knowhow up-to-date te houden.</p>
+        <p>Kortom, Verlinden Boombeheer staat voor passie en kwaliteit!</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <div class="intro">
+        <h2>Onze visie</h2>
+        <p>Als u ons inschakelt, vertrouwt u op een bedrijf dat zijn ecologische visie voortdurend in de praktijk zet. We werken steeds met het opperste respect voor elke boom – en de omliggende natuur. Onze diensten vormen de schakel tussen boom en eigenaar.</p>
+      </div>
+      <div class="twee">
+        <div class="prose">
+          <p>Wilt u meer lezen over boombeheer en boomverzorging? Hieronder vindt u meer informatie:</p>
+          <ul>
+            {links.map((l) => <li><a href={l} target="_blank" rel="noopener">{new URL(l).hostname.replace('www.', '')}</a></li>)}
+          </ul>
+        </div>
+        <Picture src={zonlicht} alt="Zonlicht tussen de takken van een bos" class="foto" formats={['avif', 'webp']} />
+      </div>
+    </div>
+  </section>
 </BaseLayout>
+
+<style>
+  .midden { text-align: center; }
+  .citaat { background: var(--color-primary); color: var(--color-primary-contrast); padding-block: var(--space-xl); text-align: center; }
+  .citaat p { font-size: var(--text-l); }
+  .citaat footer { margin-top: var(--space-s); opacity: 0.85; }
+  .intro { max-width: var(--container-narrow); margin: 0 auto var(--space-l); text-align: center; }
+  .intro p { margin-top: var(--space-s); }
+  .troeven { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-m); list-style: none; padding: 0; }
+  .troeven li { padding: var(--space-m); background: var(--color-bg-alt); border-radius: var(--radius-l); }
+  .twee { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-xl); align-items: center; }
+  .cert { display: flex; justify-content: center; align-items: center; gap: var(--space-l); }
+  .twee :global(.foto) { width: 100%; border-radius: var(--radius-l); }
+  @media (max-width: 860px) { .troeven, .twee { grid-template-columns: 1fr; } }
+</style>

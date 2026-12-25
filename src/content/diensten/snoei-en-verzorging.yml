@@ -1,0 +1,57 @@
+order: 8
+title: "Snoei en verzorging"
+headline: "Verzorging en snoei van bomen"
+description: "Boomverzorging door Verlinden Boombeheer: aanplanten, snoeien en verzorgen, vellen, stormschade opruimen en verankeren van bomen."
+blocks:
+  - title: "Boomverzorging zoals het hoort"
+    vlak: zand
+    text: |-
+      <p>Boomverzorging is een service die heel wat omhelst. U wilt uw bomen immers van kleine stek tot volgroeide boom de beste zorgen geven, zodat u er – in alle veiligheid – van kunt genieten. Bomen planten is bovendien iets wat u best doordacht doet. Niet elke boom is immers geschikt voor elke locatie. Verlinden Boombeheer adviseert u tijdens het hele groeiproces van uw bomen.</p>
+      <p>Onze service in boomverzorging is zeer compleet. U gaat in zee met een partner die een jarenlange ervaring koppelt aan een uitgebreide bomenkennis, waardoor u voor elke vraag een passend antwoord ontvangt.</p>
+    image:
+      src: ../../assets/fotos/klimmers.jpg
+      alt: "Boomverzorgers aan het werk in de kroon van een boom"
+    gallery:
+      - src: ../../assets/fotos/inv-kaart.jpg
+        alt: "Kaart met ingetekende bomen in een woonwijk"
+      - src: ../../assets/fotos/inv-luchtfoto.jpg
+        alt: "Luchtfoto van een wijk met bomen"
+      - src: ../../assets/fotos/inv-tabel-maatregelen.jpg
+        alt: "Tabel met gegevens per boom"
+      - src: ../../assets/fotos/inv-tabel-planning.jpg
+        alt: "Tabel met een meerjarenplanning per boom"
+      - src: ../../assets/fotos/bos-den.jpg
+        alt: "Gemengd bos met hoog gras"
+      - src: ../../assets/fotos/bos-sneeuw.jpg
+        alt: "Boomstammen in de sneeuw"
+      - src: ../../assets/fotos/bos-water.jpg
+        alt: "Waterkant met gras en bomen"
+      - src: ../../assets/fotos/bos-berken.jpg
+        alt: "Open plek tussen berken"
+  - title: "Onze diensten voor boomverzorging"
+    vlak: mint
+    text: |-
+      <p>Onze professionals bieden u een hele waaier aan diensten voor boomverzorging:</p>
+      <ul><li><strong>Aanplanten van bomen</strong><p>Wanneer u bomen wilt planten, bieden we deskundig advies bij uw aankoop. Of u nu een kleine of grote boom wilt planten, we begeleiden u bij de soortkeuze in functie van de standplaats.</p>
+      </li>
+      <li><strong>Snoeien en verzorgen van bomen</strong><p>Uw bomen op tijd en stond verzorgen is essentieel om ze te verzekeren van een lang leven. Verzorging hoort centraal te staan, met oog voor de boom én de klant.</p>
+      </li>
+      <li><strong>Vellen van bomen</strong><p>In sommige gevallen dienen bomen geveld te worden. Tijdens het vellen van bomen is veiligheid onze prioriteit. Wij begeleiden u bij het aanvragen en het opvolgen van een kapvergunning.</p>
+      </li>
+      <li><strong>Opruimen stormschade</strong></li>
+      <li><strong>Verankeren van bomen</strong><p>Wanneer een gesteltak slecht aan de stam gehecht is, kan er een verankering geplaatst worden. De verankering zorgt voor extra veiligheid bij takbreuk. Op die manier trachten we de boom in zijn natuurlijke staat te bewaren.</p>
+      </li></ul>
+    gallery:
+      - src: ../../assets/fotos/snoei-verankering.jpg
+        alt: "Boomkroon met verankering"
+      - src: ../../assets/fotos/snoei-beuk.jpg
+        alt: "Rode beuk in een park"
+      - src: ../../assets/fotos/snoei-materiaal.jpg
+        alt: "Klimmateriaal aan de voet van een boom"
+      - src: ../../assets/fotos/snoei-wilg.jpg
+        alt: "Wilg in een weide"
+      - src: ../../assets/fotos/snoei-wilg-2.jpg
+        alt: "Grote wilg in een weide"
+      - src: ../../assets/fotos/snoei-gebouw.jpg
+        alt: "Grote boom naast een gebouw"
+cta: "Uw bomen laten snoeien en verzorgen? Neem contact op met Verlinden Boombeheer!"

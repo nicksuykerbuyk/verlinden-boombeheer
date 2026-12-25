@@ -1,6 +1,8 @@
 # Instructies voor Claude
 
-Dit is de Astro-starter van Billie Branding (of een klantsite die ervan afgeleid is). Lees eerst `README.md`.
+Dit is verlindenboombeheer.be (Verlinden Boombeheer), gebouwd op de Astro-starter van Billie Branding. Lees eerst `README.md`.
+
+**Maintenance mode:** `maintenance` in `src/site.config.ts`. De regels staan in `src/lib/onderhoud.ts`, `src/worker.ts` voert ze uit. Niet uitzetten zonder ok van Nick.
 
 ## Uitgangspunten
 
@@ -19,9 +21,7 @@ Dit is de Astro-starter van Billie Branding (of een klantsite die ervan afgeleid
 
 ## Techniek
 
-- Astro (static) + `@astrojs/cloudflare`. Alle pagina's worden vooraf gebouwd; alleen `src/pages/api/contact.ts` draait als Worker (`prerender = false`).
-- Mail via `src/lib/mail.ts`: `smtp` (mailbox van de klant, worker-mailer) of `brevo`, gekozen in `site.form.provider`.
-- Secrets (`TURNSTILE_SECRET_KEY`, `SMTP_PASSWORD` of `BREVO_API_KEY`) staan als Secret in Cloudflare, nooit in de repo.
+- Astro (static), bewust zonder `@astrojs/cloudflare`: die adapter laat `src/worker.ts` weg bij een volledig statische site. Er is geen contactformulier (mail zit bij Microsoft 365, niet in ons beheer).
 - Publiceren gebeurt via de Cloudflare Worker die aan de repo gekoppeld is: elke push naar `main` gaat live, andere branches krijgen een previewlink.
 - Controleer na wijzigingen altijd met `npm run check` en `npm run build`.
 

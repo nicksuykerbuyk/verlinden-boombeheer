@@ -1,0 +1,28 @@
+---
+/** Het bericht dat verlindenboombeheer.be toont in maintenance mode (tekst in site.config.ts). */
+import { Picture } from 'astro:assets';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import foto from '../assets/fotos/penetrologger.jpg';
+import { site } from '../site.config';
+const { titel, alineas, ondertekening } = site.onderhoud;
+---
+
+<BaseLayout title={titel} description={alineas[1].slice(0, 150)} canonicalPath="/" kaal>
+  <section class="bericht">
+    <div class="container bericht__rij">
+      <div class="stack">
+        <h1>{titel}</h1>
+        {alineas.map((a) => <p>{a}</p>)}
+        <p>{ondertekening}</p>
+      </div>
+      <Picture src={foto} alt="Man met meettoestel naast de stam van een grote boom" class="bericht__foto" formats={['avif', 'webp']} widths={[400, 644]} sizes="(max-width: 860px) 90vw, 480px" loading="eager" />
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .bericht { min-height: 100svh; display: grid; align-items: center; padding-block: var(--space-xl); background: var(--color-logo); color: var(--color-primary-contrast); }
+  .bericht__rij { display: grid; grid-template-columns: 1.2fr 1fr; gap: var(--space-xl); align-items: center; }
+  .bericht :global(.bericht__foto) { width: 100%; max-height: 80svh; object-fit: cover; border-radius: var(--radius-l); }
+  @media (max-width: 860px) { .bericht__rij { grid-template-columns: 1fr; } }
+</style>

@@ -10,7 +10,8 @@ import { execSync } from 'node:child_process';
 
 const config = await readFile(new URL('../src/site.config.ts', import.meta.url), 'utf8');
 const pick = (key) => new RegExp(`\\b${key}:\\s*['"]([^'"]*)['"]`).exec(config)?.[1] ?? '';
-const live = !/\blive:\s*false\b/.test(config);
+// In maintenance mode toont het echte domein enkel het bericht: dan testen we de volledige site op workers.dev.
+const live = !/\blive:\s*false\b/.test(config) && !/\bmaintenance:\s*true\b/.test(config);
 const url = (process.env.KLIKRONDE_URL || (live ? pick('url') : pick('previewUrl'))).replace(/\/$/, '');
 const sha = process.env.EXPECTED_SHA;
 

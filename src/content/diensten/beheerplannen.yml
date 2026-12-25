@@ -1,0 +1,49 @@
+order: 4
+title: "Beheerplannen"
+headline: "Boombeheerplan voor een veilig en duurzaam bomenbestand"
+description: "Een boomplan afgestemd op de levensfase en de toestand van uw bomen: de beste garantie voor een veilig en duurzaam bomenbestand."
+blocks:
+  - title: "Beheerplannen"
+    vlak: zand
+    text: |-
+      <p>Wenst u een overzicht over langere termijn? Dan is een boomplan de oplossing voor u.</p>
+      <p>Door een boomplan afgestemd op de levensfase en de toestand van uw bomen krijgt u de beste garantie voor een veilig en duurzaam bomenbestand. Met de krachtige tool ArcGIS visualiseren we gegevens om een beter inzicht te krijgen. Maar we gaan ook verder: met i-Tree Canopy berekenen we de actuele bedekkingsgraad van de boomkronen in een gebied.</p>
+  - title: "Ecosysteem"
+    vlak: mint
+    text: |-
+      <p>Ecosysteemdiensten zijn pijlers in onze visie. Een groene stad zorgt voor gezondere inwoners!</p>
+      <p>Het team van Verlinden Boombeheer ondersteunt u bij het opstellen van:</p>
+      <ul><li><a href="#boomplan">boomplan</a></li>
+      <li><a href="#natuurbeheerplan">natuurbeheerplan</a></li></ul>
+    image:
+      src: ../../assets/fotos/ecosysteemdiensten.jpg
+      alt: "Tekening van de ecosysteemdiensten van een boom, zoals CO2-fixatie, luchtfiltering, schaduw en biodiversiteit"
+  - title: "Boomplan"
+    vlak: zand
+    text: |-
+      <ul><li><strong>Inventarisatie – ArcGIS</strong><p>Een goede inventarisatie is de onmisbare basis voor een goed boombeheer. Verlinden Boombeheer heeft alle kennis om de inventarisatie van uw bomen uit te voeren en dit voor ieder op maat: van beperkte inventarisatie tot uitgebreid bomenplan.</p>
+      <p>De inventarisatie wordt gerealiseerd in ArcGIS.</p>
+      </li>
+      <li><strong>Boomcontrole - VTA</strong><p>Door een boomcontrole krijgen we een zicht op de toestand van uw bomenbestand. Aan de hand van deze controle worden de beheerplannen opgesteld.</p>
+      </li>
+      <li><strong>Visie</strong><p>We vertrekken steeds vanuit uw visie aangevuld met onze duurzame en ecologische visie, waarna we een gedetailleerd plan op maat ontwikkelen dat aansluit bij uw doelen. Zo bouwt u gericht aan de toekomst van uw bomenbestand.</p>
+      </li>
+      <li><strong>Boombeheerplan</strong><p>In een boombeheerplan krijgt u een gedetailleerd overzicht van de te nemen maatregelen over heel de beheerperiode.</p>
+      <p>We zorgen voor een optimale kostenspreiding met maximaal effect, zodat uw investering rendeert en resultaat oplevert.</p>
+      </li>
+      <li><strong>Opvolging</strong><p>Sommige gebreken dienen opgevolgd te worden. Tijdens een periodieke controle zien we of de toestand van de boom de goede kant uitgaat en kan er ingegrepen worden als deze verandert. De zomercontrole wordt uitgevoerd in het groeiseizoen om de conditie te controleren en de najaarscontrole in het najaar om de aanwezigheid van zwammen te controleren.</p>
+      </li></ul>
+  - title: "Natuurbeheerplan"
+    vlak: salie
+    text: |-
+      <p>Voor bomen die als bos beheerd worden, wordt er een natuurbeheerplan opgemaakt. Een natuurbeheerplan is 24 jaar geldig. Het meest toegepaste natuurbeheerplan is het natuurbeheerplan type 1. Het NBP type 1 staat voor het behoud van de huidige natuurwaarden.</p>
+    gallery:
+      - src: ../../assets/fotos/plan-gemeente.jpg
+        alt: "Kaart van een gemeente met ingetekende bomen"
+      - src: ../../assets/fotos/plan-perceel.jpg
+        alt: "Perceelsplan met zones rond de bomen"
+      - src: ../../assets/fotos/bos-water.jpg
+        alt: "Waterkant met gras en bomen"
+      - src: ../../assets/fotos/bos-berken.jpg
+        alt: "Open plek tussen berken"
+cta: "Een boomplan laten opstellen? Neem contact op met Verlinden Boombeheer!"

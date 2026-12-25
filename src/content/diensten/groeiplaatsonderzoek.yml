@@ -1,0 +1,32 @@
+order: 6
+title: "Groeiplaatsonderzoek"
+headline: "Verdichting meten, bodemanalyse en bodemprofiel bestuderen"
+description: "Groeiplaatsonderzoek door Verlinden Boombeheer: verdichting meten met een penetrologger, bodemanalyse en bodemprofiel, met gericht advies."
+blocks:
+  - title: "Groeiplaatsonderzoek"
+    vlak: zand
+    text: |-
+      <p>De groeiplaats is een belangrijk aspect in het boombeheer. Hoe kan een boom oud worden op een plaats waar hij niet kan groeien?</p>
+      <p>Zuurstof, water en voedingselementen zijn voor bomen essentieel om te leven of te groeien. Maar eigenlijk is het systeem veel complexer. Elke loof- en naaldboom heeft een boomsoorteigen ecosysteem waar schimmels, bacteriën, insecten en dieren samenleven in en rond de boom.</p>
+    image:
+      src: ../../assets/fotos/bodemmeting.jpg
+      alt: "Bodemonderzoek in een tuin met meetmateriaal op een zeil"
+  - title: "Plaatsonderzoek"
+    vlak: mint
+    text: |-
+      <ul><li><strong>Verdichting - penetrologger</strong><p>De gezondheid van uw boom wordt voornamelijk bepaald door de gezondheid en structuur van de bodem. Te dichte bodems of ondergrondse, ondoordringbare lagen kunnen de groei van uw bomen belemmeren. Met een penetrologger meten we de mate van de verdichting of de diepte van de ondoordringbare lagen en kunnen we u gericht adviseren.</p>
+      </li>
+      <li><strong>Bodemanalyse</strong><p>Zijn alle voedingselementen aanwezig in de bodem? Zijn de voedingselementen opneembaar? Is er bodemleven aanwezig? Met een bodemanalyse bepalen we de samenstelling van de bodem en adviseren we u in een bodemverbetering.</p>
+      </li>
+      <li><strong>Bodemprofiel</strong><p>Door het graven van een profielkuil bestuderen we het bodemprofiel. Is de bodem verstoord tijdens bouwwerken? Is er bodemleven aanwezig? Met een bodemprofiel krijgen we een zicht op de ondergrondse situatie en kunnen we u gericht adviseren in een bodemverbetering.</p>
+      </li></ul>
+    gallery:
+      - src: ../../assets/fotos/groei-boom.jpg
+        alt: "Boom op een terrein met werken"
+      - src: ../../assets/fotos/groei-meting.jpg
+        alt: "Bodemonderzoek op een gazon"
+      - src: ../../assets/fotos/penetrologger.jpg
+        alt: "Man met meettoestel naast de stam van een grote boom"
+      - src: ../../assets/fotos/verdichting.jpg
+        alt: "Grafiek met de gemeten bodemverdichting rond een beuk"
+cta: "Groeiplaatsonderzoek laten uitvoeren? Neem contact op met Verlinden Boombeheer!"

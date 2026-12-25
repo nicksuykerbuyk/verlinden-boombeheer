@@ -1,0 +1,36 @@
+---
+import { getCollection } from 'astro:content';
+import { Image } from 'astro:assets';
+import boom from '../../assets/boom.png';
+
+const { kop: Kop = 'h2' } = Astro.props as { kop?: 'h2' | 'h3' };
+const diensten = (await getCollection('diensten')).sort((a, b) => a.data.order - b.data.order);
+---
+
+<ul class="diensten">
+  {diensten.map((d) => (
+    <li>
+      <Image src={boom} alt="" width={60} height={68} />
+      <Kop class="diensten__titel"><a href={`/diensten/${d.id}/`}>{d.data.title}</a></Kop>
+      <p>{d.data.title} laten uitvoeren door Verlinden Boombeheer.</p>
+      <span class="diensten__meer" aria-hidden="true">Lees meer →</span>
+    </li>
+  ))}
+</ul>
+
+<style>
+  .diensten { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-m); list-style: none; padding: 0; }
+  @media (max-width: 1024px) { .diensten { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { .diensten { grid-template-columns: 1fr; } }
+  .diensten li {
+    position: relative; display: flex; flex-direction: column; gap: var(--space-s); padding: var(--space-m);
+    background: var(--color-bg); border: 1px solid var(--color-border); border-radius: var(--radius-l); transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .diensten li:hover { border-color: var(--color-primary); box-shadow: var(--shadow-m); }
+  .diensten li { hyphens: auto; }
+  .diensten__titel { font-size: var(--text-l); }
+  .diensten__titel a { color: inherit; text-decoration: none; }
+  /* De hele kaart is klikbaar */
+  .diensten__titel a::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+  .diensten__meer { margin-top: auto; color: var(--color-primary); font-weight: 600; }
+</style>

@@ -1,0 +1,58 @@
+order: 1
+title: "Boomveiligheidscontrole"
+headline: "Boomveiligheidscontrole en boomwaardebepaling"
+subheadline: "Deze diensten staan ter beschikking van zowel particulieren als verzekeraars. Wilt u meer weten? Aarzel niet om ons te contacteren voor een gesprek."
+description: "Laat een boomveiligheidscontrole uitvoeren door ervaren experts met vakkennis: visuele controle, klimmende controle, stormschade en boomwaardebepaling."
+blocks:
+  - title: "Boomveiligheidscontrole met oog voor detail"
+    vlak: wit
+    text: |-
+      <p>Genieten van uw bomen, dat doet u uiteraard het liefst in alle veiligheid. Indien de mogelijkheid bestaat dat uw bomen een bedreiging vormen voor hun omgeving, laat u het best een boomveiligheidscontrole uitvoeren. Deze controle wordt uitgevoerd door ervaren experts met vakkennis.</p>
+    image:
+      src: ../../assets/fotos/uitzicht.jpg
+      alt: "Uitzicht over de boomtoppen en velden"
+    gallery:
+      - src: ../../assets/fotos/inv-kaart.jpg
+        alt: "Kaart met ingetekende bomen in een woonwijk"
+      - src: ../../assets/fotos/inv-luchtfoto.jpg
+        alt: "Luchtfoto van een wijk met bomen"
+      - src: ../../assets/fotos/inv-tabel-maatregelen.jpg
+        alt: "Tabel met gegevens per boom"
+      - src: ../../assets/fotos/inv-tabel-planning.jpg
+        alt: "Tabel met een meerjarenplanning per boom"
+      - src: ../../assets/fotos/bos-den.jpg
+        alt: "Gemengd bos met hoog gras"
+      - src: ../../assets/fotos/bos-sneeuw.jpg
+        alt: "Boomstammen in de sneeuw"
+      - src: ../../assets/fotos/bos-water.jpg
+        alt: "Waterkant met gras en bomen"
+      - src: ../../assets/fotos/bos-berken.jpg
+        alt: "Open plek tussen berken"
+  - title: "Visuele boomcontrole"
+    vlak: zand
+    text: |-
+      <p>Tijdens een visuele boomcontrole worden uw bomen visueel gecontroleerd vanop de begane grond. Uw bomen worden <strong>gecontroleerd op een ruime waaier aan gebreken</strong>. Hiervoor worden strenge, vastgelegde normen toegepast. Op basis van de uitkomst van deze controle, adviseren we u over de nodige ingrepen.</p>
+    image:
+      src: ../../assets/fotos/cedar.jpg
+      alt: "Grote ceder in een park"
+  - title: "Klimmende boomcontrole"
+    vlak: wit
+    text: |-
+      <p>Sommige gebreken zijn niet zichtbaar vanop de begane grond. In dat geval wordt er een <strong>klimmende controle</strong> uitgevoerd. Een klimmende controle wordt niet standaard uitgevoerd en is een vorm van <strong>nader onderzoek</strong>.</p>
+  - title: "Boomveiligheid bij stormschade"
+    vlak: mint
+    text: |-
+      <p>Hebben uw bomen geleden onder een storm of rukwinden? Kies dan voor absolute veiligheid en laat de staat van uw bomen controleren door een professional. Indien nodig kan de boom nader onderzocht worden op stabiliteit of breukvastheid door een <a href="/diensten/trekproeven/">trekproef</a> of een <a href="/diensten/tomografie/">tomograaftest</a> uit te voeren. Zo verzekert u zich ervan dat ze geen bedreiging vormen voor u, uw gezin of uw woning.</p>
+    gallery:
+      - src: ../../assets/fotos/cedar.jpg
+        alt: "Grote ceder in een park"
+      - src: ../../assets/fotos/rode-beuk.jpg
+        alt: "Grote rode beuk in een weide"
+      - src: ../../assets/fotos/uitzicht.jpg
+        alt: "Uitzicht over de boomtoppen en velden"
+  - title: "Boomwaardebepaling - expertise"
+    vlak: wit
+    text: |-
+      <p>Wanneer uw bomen beschadigd of vernield worden, wilt u uiteraard weten wat de juiste waarde van de bomen is. Aan de hand van de boomwaarde wordt de kostprijs voor de aangebrachte schade berekend. Dat is belangrijk om de zaken uit te klaren met uw verzekeringsmaatschappij. Tijdens een expertise wordt de schadevergoeding berekend en beschrijven we de toestand van de boom en de aard van de beschadiging.</p>
+      <p>Bij Verlinden Boombeheer hanteren we de Uniforme Methode voor Waardebepaling, zoals gestipuleerd door het VVOG. Deze algemeen aanvaarde methode leent zich tot de berekening van onder meer schadevergoedingen voor beschadigde of vernielde bomen.</p>
+cta: "Een boomveiligheidscontrole laten uitvoeren? Neem contact op met Verlinden Boombeheer!"

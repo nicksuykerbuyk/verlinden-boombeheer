@@ -1,0 +1,28 @@
+order: 3
+title: "Trekproeven"
+headline: "Trekproeven om de stabiliteit en breukvastheid van bomen te meten"
+description: "Onze trekproeven worden uitgevoerd met een PiCUS TreeQinetic om de stabiliteit en de breukvastheid van bomen te meten. Een niet destructieve techniek."
+blocks:
+  - title: "Trekproeven"
+    vlak: wit
+    text: |-
+      <p>Onze trekproeven worden uitgevoerd met een PiCUS© TreeQinetic en worden toegepast om de stabiliteit en de breukvastheid te meten.</p>
+      <p><strong>Meten is weten!</strong></p>
+    image:
+      src: ../../assets/fotos/trekproef-grafiek.jpg
+      alt: "Grafiek met het resultaat van een trekproef"
+  - title: "Wat is een trekproef?"
+    vlak: salie
+    text: |-
+      <p>Bij een trekproef wordt op basis van de omgevingsfactoren, het windoppervlak en de toestand van de boom de belasting bepaald die de boom moet kunnen weerstaan bij 12 Beaufort. Een bepaald percentage van deze belasting wordt op de boom uitgeoefend met een lier waarbij zeer nauwkeurig de kanteling van de kluit en/of de buiging van de stam worden ingemeten. Dit geeft een accuraat beeld van de stabiliteit van de wortelkluit en/of de breukgevoeligheid van de stam op het moment van de meting.</p>
+      <p>Op basis daarvan krijgt de boom een veiligheidsanalyse en advies naar veilige hoogte.</p>
+    gallery:
+      - src: ../../assets/fotos/trekproef-schoten.jpg
+        alt: "Meettoestellen op een boomstam tijdens een trekproef"
+      - src: ../../assets/fotos/trekproef-beuk.jpg
+        alt: "Stam van een beuk met meetlat en meettoestellen"
+  - title: "Niet destructief"
+    vlak: wit
+    text: |-
+      <p>Een trekproef is een niet destructieve onderzoekstechniek. Een ruime kennis van de onderzoeker blijft noodzakelijk om de gegevens te interpreteren en de juiste conclusies te trekken.</p>
+cta: "Een trekproef laten uitvoeren? Neem contact op met Verlinden Boombeheer!"

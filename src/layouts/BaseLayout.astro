@@ -13,10 +13,13 @@ interface Props {
   description?: string;
   image?: string;
   noindex?: boolean;
+  canonicalPath?: string;
   schema?: Record<string, unknown> | Record<string, unknown>[];
+  /** Zonder header en footer (voor het maintenance-bericht) */
+  kaal?: boolean;
 }
 
-const props = Astro.props;
+const { kaal = false, ...props } = Astro.props;
 ---
 
 <!doctype html>
@@ -26,19 +29,18 @@ const props = Astro.props;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="sitemap" href="/sitemap-index.xml" />
+    {!kaal && <link rel="sitemap" href="/sitemap-index.xml" />}
     <Font cssVariable="--font-brand-body" preload />
-    <!-- Extra lettertype? <Font cssVariable="--font-brand-heading" preload /> -->
     <Seo {...props} />
     <slot name="head" />
   </head>
   <body>
     <a class="skip-link" href="#main">Naar de inhoud</a>
-    <Header />
+    {!kaal && <Header />}
     <main id="main">
       <slot />
     </main>
-    <Footer />
+    {!kaal && <Footer />}
     <CookieBanner />
   </body>
 </html>

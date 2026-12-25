@@ -9,15 +9,25 @@
 
 :root {
   /* Kleuren */
-  --color-primary: #1f3a5f;
+  --color-primary: #1e6b39;
   --color-primary-contrast: #ffffff;
-  --color-accent: #e07a3f;
-  --color-accent-contrast: #ffffff;
-  --color-text: #1b1b1b;
-  --color-text-muted: #5c5c5c;
+  --color-accent: #ffde82;
+  --color-accent-contrast: #1d2a1e;
+  --color-text: #1d2a1e;
+  --color-text-muted: #55614f;
   --color-bg: #ffffff;
-  --color-bg-alt: #f4f2ee;
-  --color-border: #e2ded6;
+  --color-bg-alt: #f1f6ec;
+  --color-border: #d8e2d0;
+  /* Groen van de headerbalk: exact de achtergrond van het logo */
+  --color-logo: #47803b;
+  /* Vlakken op de dienstpagina's */
+  --color-zand: #f6edd9;
+  --color-mint: #d5f3d3;
+  --color-salie: #a8c9a4;
+  --color-grijs: #e5e5e5;
+  /* Donkere laag over foto's */
+  --overlay: rgb(0 0 0 / 0.58);
+  --overlay-donker: rgb(0 0 0 / 0.78);
   --color-success: #2e7d4f;
   --color-error: #b3261e;
 
@@ -25,7 +35,7 @@
   --font-body: var(--font-brand-body);
   /* Apart koplettertype? Voeg een tweede font toe met cssVariable '--font-brand-heading' en gebruik die hier. */
   --font-heading: var(--font-body);
-  --font-weight-heading: 700;
+  --font-weight-heading: 500;
   --line-height-body: 1.6;
   --line-height-heading: 1.15;
 
@@ -49,7 +59,7 @@
   --radius-s: 4px;
   --radius-m: 8px;
   --radius-l: 16px;
-  --radius-button: var(--radius-m);
+  --radius-button: 0;
   --shadow-s: 0 1px 3px rgb(0 0 0 / 0.08);
   --shadow-m: 0 8px 24px rgb(0 0 0 / 0.08);
 

@@ -1,0 +1,28 @@
+order: 5
+title: "Erfgoed"
+headline: "Gespecialiseerd beheer van veteraanbomen en bijzondere bomen"
+description: "Als consultant veteraanbomen is Verlinden Boombeheer gespecialiseerd in het beheer van veteraanbomen en bijzondere bomen, met een beheerplan per boom."
+blocks:
+  - title: "Erfgoed"
+    vlak: zand
+    text: |-
+      <p>Als consultant veteraanbomen zijn we gespecialiseerd in het beheer van veteraanbomen.</p>
+      <p>Voor elke veteraanboom wordt er een beheerplan opgemaakt. Dit om ervoor te zorgen dat de boom zo lang als mogelijk behouden wordt. Maar niet alleen de veteraanboom is van belang. Zijn omgeving bestaande uit een typische fauna en flora is even belangrijk.</p>
+  - title: "Maar wat is een veteraanboom?"
+    vlak: salie
+    text: |-
+      <p>Er bestaan verschillende definities maar de volgende drie principes zijn cruciaal:</p>
+      <ul><li>Bomen met een ecologische, esthetische of culturele waarde omwille van hun leeftijd;</li>
+      <li>Bomen in de aftakelingsfase van hun leven of met kenmerken die op vergaande leeftijd wijzen, zoals holtes, rot, schimmels, dode kroondelen of een onderbroken restwand;</li>
+      <li>Bomen die oud zijn in verhouding tot andere bomen van dezelfde soort.</li></ul><p>De omtrek van de boom is geen betrouwbaar criterium om van een veteraanboom te spreken.</p>
+    image:
+      src: ../../assets/fotos/oude-boom.jpg
+      alt: "Tekening van een oude boom met een dikke stam en brede kroon"
+  - title: "Bijzondere bomen"
+    vlak: grijs
+    text: |-
+      <p>Niet alleen veteraanbomen komen in aanmerking voor een gespecialiseerd beheer. Ook bijzondere bomen zoals bomen met monumentale afmetingen of herdenkingsbomen komen in aanmerking.</p>
+    image:
+      src: ../../assets/vetcert.png
+      alt: "Logo VETcert, Certified Veteran Tree Specialist"
+cta: "Een beheerplan voor uw veteraanbomen of bijzondere bomen? Neem contact op met Verlinden Boombeheer!"

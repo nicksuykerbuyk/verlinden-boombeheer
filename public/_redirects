@@ -1,5 +1,18 @@
-# Doorverwijzingen (301) van oude URL's naar nieuwe, vooral bij een overzet van WordPress.
-# Eén regel per URL: /oude-url /nieuwe-url 301
-# Voorbeelden:
-# /diensten/schilderwerken-binnen/ /schilderwerken/ 301
-# /contact-2/ /#contact 301
+# Oude WordPress-URL's van verlindenboombeheer.be
+/home/ / 301
+/cookiebeleid/ /privacy/ 301
+/wp-content/uploads/Privacybeleid-Privacy-Policy.pdf /privacy/ 301
+/wp-content/uploads/Privacybeleid-Privacy-Policy-1.pdf /privacy/ 301
+/feed/ / 301
+/comments/feed/ / 301
+/wp-admin/* / 301
+/wp-login.php / 301
+# Adressen van de site vóór WordPress (Wix)
+/boomveiligheidscontrole /diensten/boomveiligheidscontrole/ 301
+/tomografie /diensten/tomografie/ 301
+/trekproeven /diensten/trekproeven/ 301
+/beheerplannen /diensten/beheerplannen/ 301
+/erfgoed /diensten/erfgoed/ 301
+/groeiplaatsonderzoek /diensten/groeiplaatsonderzoek/ 301
+/werfbegeleiding /diensten/werfbegeleiding/ 301
+/snoeienverzorging /diensten/snoei-en-verzorging/ 301

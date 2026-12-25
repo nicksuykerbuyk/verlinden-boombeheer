@@ -1,5 +1,5 @@
 ---
-import { site } from '../site.config';
+import { site, telHref } from '../site.config';
 import { needsConsent } from '../lib/consent';
 
 const { contact, socials } = site;
@@ -18,11 +18,12 @@ const labels: Record<string, string> = { facebook: 'Facebook', instagram: 'Insta
           {contact.address.postalCode} {contact.address.city}
         </p>
       )}
-      {contact.vat && <p>Btw: {contact.vat}</p>}
+      {contact.vat && <p>BTW nr {contact.vat}</p>}
     </div>
 
     <div class="stack" style="--stack-space: var(--space-xs)">
-      {contact.phone && <p><a href={`tel:${contact.phone.replace(/[^+\d]/g, '')}`}>{contact.phone}</a></p>}
+      <p><a href={telHref(contact.phone)}>{contact.phone}</a></p>
+      <p><a href={telHref(contact.phone2)}>{contact.phone2}</a></p>
       {contact.email && <p><a href={`mailto:${contact.email}`}>{contact.email}</a></p>}
       {socialLinks.length > 0 && (
         <ul class="site-footer__socials">
@@ -34,10 +35,12 @@ const labels: Record<string, string> = { facebook: 'Facebook', instagram: 'Insta
     </div>
   </div>
 
+  <p class="container site-footer__cta"><a class="btn btn--primary" href="/contact/">Contacteer ons</a></p>
+
   <div class="container site-footer__bottom">
     <p>© {year} {site.name}</p>
     <ul>
-      <li><a href="/privacy">Privacyverklaring</a></li>
+      <li><a href="/privacy/">Privacyverklaring</a></li>
       {needsConsent && <li><button type="button" data-cookie-settings>Cookie-instellingen</button></li>}
       <li>Website door <a href="https://billiebranding.be" target="_blank" rel="noopener">Billie Branding</a></li>
     </ul>
@@ -45,9 +48,11 @@ const labels: Record<string, string> = { facebook: 'Facebook', instagram: 'Insta
 </footer>
 
 <style>
-  .site-footer { background: var(--color-primary); color: var(--color-primary-contrast); padding-top: var(--space-xl); font-size: var(--text-s); }
+  .site-footer { background: var(--color-text); color: var(--color-primary-contrast); padding-top: var(--space-xl); font-size: var(--text-s); }
   .site-footer a, .site-footer button { color: inherit; }
   .site-footer__grid { display: grid; gap: var(--space-l); grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .site-footer .btn--primary { color: var(--color-accent-contrast); }
+  .site-footer__cta { margin-top: var(--space-l); }
   .site-footer__name { font-weight: 700; font-size: var(--text-m); }
   .site-footer__socials { display: flex; gap: var(--space-s); list-style: none; padding: 0; }
   .site-footer__bottom {

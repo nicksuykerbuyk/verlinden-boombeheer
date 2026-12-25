@@ -6,14 +6,16 @@ interface Props {
   description?: string;
   image?: string;
   noindex?: boolean;
+  /** Ander canoniek pad dan het adres van de pagina zelf */
+  canonicalPath?: string;
   /** Extra structured data (JSON-LD) voor deze pagina */
   schema?: Record<string, unknown> | Record<string, unknown>[];
 }
 
-const { title, description = site.description, image = site.ogImage, noindex = false, schema } = Astro.props;
+const { title, description = site.description, image = site.ogImage, noindex = false, canonicalPath = Astro.url.pathname, schema } = Astro.props;
 
 const fullTitle = title ? `${title} | ${site.name}` : site.name;
-const canonical = new URL(Astro.url.pathname, site.url).href;
+const canonical = new URL(canonicalPath, site.url).href;
 const imageUrl = new URL(image, site.url).href;
 
 const { address } = site.contact;

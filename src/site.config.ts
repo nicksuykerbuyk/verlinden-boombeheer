@@ -1,105 +1,75 @@
-/**
- * Alle klantgegevens op één plek.
- * Per klant: dit bestand invullen + src/styles/tokens.css aanpassen.
- */
+/** Alle klantgegevens en instellingen op één plek. */
 export const site = {
   /** Volledige URL zonder slash op het einde (nodig voor sitemap en canonical links) */
-  url: 'https://example.be',
-  /** workers.dev-adres van de Worker; de automatische klikronde test hier zolang de site niet live is */
+  url: 'https://verlindenboombeheer.be',
+  /** workers.dev-adres van de Worker (toont altijd de volledige website). Invullen zodra de Worker gekoppeld is; leeg = klikronde op GitHub wordt overgeslagen */
   previewUrl: '',
-  name: 'Bedrijfsnaam',
-  /** Standaard SEO-omschrijving, per pagina te overschrijven */
-  description: 'Korte omschrijving van het bedrijf (± 150 tekens).',
+  /** Bij de livegang op true zetten: dan test de klikronde het echte domein */
+  live: false,
+
+  /**
+   * MAINTENANCE MODE
+   * true  = verlindenboombeheer.be toont op elk adres enkel het bericht hieronder.
+   * false = de volledige website is zichtbaar.
+   * Aanpassen, opslaan en pushen naar main: na de build staat het online.
+   */
+  maintenance: true,
+  onderhoud: {
+    titel: 'Verlinden Boombeheer verhuist naar Portugal',
+    alineas: [
+      'Beste klanten en bezoekers,',
+      'Jammer genoeg zal ik vanaf nu niet meer reageren op aanvragen in België. Wij zijn namelijk permanent verhuisd naar het mooie Portugal en zetten de zaak daar verder.',
+      'Ik wil graag iedereen bedanken die wij de afgelopen jaren mochten helpen en die ons geholpen hebben.',
+      'Hopelijk tot ooit nog eens.',
+    ],
+    ondertekening: 'Serge',
+  },
+
+  name: 'Verlinden Boombeheer',
+  description: 'Verlinden Boombeheer is een gecertificeerd advies- en onderzoeksbureau voor boombeheer (European Tree Technician/ETT) in de regio Antwerpen.',
+  tagline: 'Boomadviseur regio Antwerpen',
   locale: 'nl-BE',
-  /** Standaard deelafbeelding (1200×630) in /public */
   ogImage: '/og-image.jpg',
 
   contact: {
-    email: 'info@example.be',
-    phone: '',
-    /** Laat leeg wat niet van toepassing is */
-    address: {
-      street: '',
-      postalCode: '',
-      city: '',
-      country: 'BE',
-    },
-    vat: '', // BE0123.456.789
+    email: 'info@verlindenboombeheer.be',
+    phone: '0486 21 50 36',
+    phone2: '03 366 62 35',
+    address: { street: 'Varenlaan 11', postalCode: '2910', city: 'Essen', country: 'BE' },
+    vat: 'BE0700.179.157',
+    hours: [
+      ['Maandag', '08:00 - 19:00'],
+      ['Dinsdag', '08:00 - 19:00'],
+      ['Woensdag', '08:00 - 19:00'],
+      ['Donderdag', '08:00 - 19:00'],
+      ['Vrijdag', '08:00 - 19:00'],
+      ['Zaterdag', '09:00 - 13:00'],
+      ['Zondag', 'Gesloten'],
+    ],
   },
 
-  /** Hoofdmenu. Volgorde = volgorde in de header. */
   nav: [
     { label: 'Home', href: '/' },
-    { label: 'Contact', href: '/#contact' },
+    { label: 'Over ons', href: '/over/' },
+    { label: 'Diensten', href: '/diensten/' },
+    { label: 'Contact', href: '/contact/' },
   ],
 
-  /** Knop rechts in de header (optioneel, zet op null om te verbergen) */
-  headerCta: { label: 'Contacteer ons', href: '/#contact' } as { label: string; href: string } | null,
-
   socials: {
-    facebook: '',
-    instagram: '',
-    linkedin: '',
+    facebook: 'https://www.facebook.com/people/Verlinden-Boombeheer/100064047582897/',
+    linkedin: 'https://be.linkedin.com/in/serge-verlinden-02805930',
   },
 
-  /** Contactformulier */
-  form: {
-    /** Waar de aanvragen naartoe gaan */
-    to: 'info@example.be',
-    /**
-     * Hoe de mail verstuurd wordt:
-     * - 'smtp':  via de eigen mailbox van de klant (bv. MXroute). Wachtwoord = Secret SMTP_PASSWORD.
-     * - 'brevo': via Brevo. API-sleutel = Secret BREVO_API_KEY.
-     */
-    provider: 'smtp' as 'smtp' | 'brevo',
-    /**
-     * Afzender. Bij smtp: het adres van de mailbox zelf (anders faalt SPF/DKIM).
-     * Bij brevo: een geverifieerde afzender in Brevo.
-     */
-    from: { email: 'website@example.be', name: 'Website' },
-    smtp: {
-      /** Bij MXroute: de servernaam uit het MXroute-panel (bv. xxx.mxrouting.net) */
-      host: 'mail.example.be',
-      /** 465 = TLS (aanbevolen), 587 = STARTTLS */
-      port: 465,
-      username: 'website@example.be',
-      /** Naam van de mailprovider voor de privacyverklaring (bv. 'MXroute') */
-      providerName: 'MXroute',
-    },
-    /**
-     * Turnstile site key (publiek). Dit is de testsleutel van Cloudflare,
-     * die altijd slaagt: vervangen door de echte sleutel per site.
-     */
-    turnstileSiteKey: '1x00000000000000000000AA',
-  },
+  /** Statistieken via Cloudflare Web Analytics (zonder cookies). Hier leeg laten = geen cookiebanner. */
+  analytics: { ga4Id: '', metaPixelId: '' },
 
-  /**
-   * Bezoekersstatistieken gebeuren standaard via Cloudflare Web Analytics (zonder cookies,
-   * automatisch ingevoegd door Cloudflare, aan te zetten per zone in het dashboard).
-   * Google Analytics 4 en de Meta-pixel alleen als de klant het echt nodig heeft.
-   * Allebei leeg = geen trackers en geen cookiebanner (standaard).
-   * Eén ingevuld = cookiebanner verschijnt, het script laadt pas na toestemming.
-   */
-  analytics: {
-    ga4Id: '',
-    /** Meta-pixel-id. Ook de CSP in public/_headers aanvullen (zie CookieBanner.astro). */
-    metaPixelId: '',
-  },
-
-  /**
-   * Privacyverklaring: wordt automatisch opgebouwd uit de instellingen hierboven.
-   * Hier alleen aanvullen wat niet af te leiden is.
-   */
   privacy: {
     /** Datum van de laatste wijziging (JJJJ-MM-DD) */
-    updated: '2026-12-03',
-    /** Hoe lang berichten via het formulier bewaard worden. Afstemmen met de klant. */
-    retention: 'zolang nodig is om je vraag te behandelen en eventuele opvolging te verzorgen',
-    /** Ingesloten inhoud via <Embed> (laadt pas na een klik): 'youtube' en/of 'maps' */
+    updated: '2026-12-25',
     embeds: [] as ('youtube' | 'maps')[],
-    /** Extra diensten die persoonsgegevens verwerken (bv. een boekingstool of een andere <Embed type="iframe">) */
     extraProcessors: [] as { name: string; purpose: string; url: string }[],
   },
 };
 
+export const telHref = (nr: string) => `tel:+32${nr.replace(/\D/g, '').replace(/^0/, '')}`;
 export type Site = typeof site;

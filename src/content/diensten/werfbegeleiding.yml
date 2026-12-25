@@ -1,0 +1,24 @@
+order: 7
+title: "Werfbegeleiding"
+headline: "Werfbegeleiding"
+description: "Bouwen of verbouwen rond bestaande bomen? Verlinden Boombeheer controleert, beschermt en begeleidt uw bomen van het begin tot het einde van de werken."
+blocks:
+  - title: "Verbouwen?"
+    vlak: mint
+    text: |-
+      <p>Bent u van plan om te bouwen of te verbouwen? Laat uw bomen controleren voor de aanvang van de bouwwerken.</p>
+  - title: "Hoe doen we dit?"
+    vlak: salie
+    text: |-
+      <ul><li>Door een bomentoets of een bomen-effecten-analyse onderzoeken we de invloed van de werken op uw bomen en denken we actief mee aan de beste oplossing.</li>
+      <li>Met een boombeschermingsplan beschermen we uw bomen tijdens de werken. Worden de werken uitgevoerd binnen de totale boombeschermingszone? Wordt er een bronbemaling uitgevoerd? We adviseren u en begeleiden uw bomen van het begin tot het einde van de werken.</li></ul>
+    gallery:
+      - src: ../../assets/fotos/werf-sleuf.jpg
+        alt: "Uitgegraven sleuf vlak naast een boom"
+      - src: ../../assets/fotos/werf-laan.jpg
+        alt: "Wegenwerken langs een rij bomen"
+      - src: ../../assets/fotos/werf-graafwerk.jpg
+        alt: "Graafwerken tussen de bomen"
+      - src: ../../assets/fotos/werf-stam.jpg
+        alt: "Beschadigde stam op een werf"
+cta: "Werfbegeleiding bij werken rond bestaande bomen? Neem contact op met Verlinden Boombeheer!"

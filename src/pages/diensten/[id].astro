@@ -1,0 +1,66 @@
+---
+import { getCollection } from 'astro:content';
+import { Picture } from 'astro:assets';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Hero from '../../components/sections/Hero.astro';
+import Gallery from '../../components/sections/Gallery.astro';
+import laan from '../../assets/fotos/werf-laan.jpg';
+
+export async function getStaticPaths() {
+  return (await getCollection('diensten')).map((dienst) => ({ params: { id: dienst.id }, props: { dienst } }));
+}
+const { title, headline, subheadline, description, blocks, cta } = Astro.props.dienst.data;
+const anker = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+---
+
+<BaseLayout title={title} description={description}>
+  <Hero title={headline} subtitle={subheadline} />
+
+  {blocks.map((b, i) => (
+    <section class={`section blok blok--${b.vlak}`} id={anker(b.title)}>
+      <div class="container">
+        <div class:list={['blok__rij', b.image && 'blok__rij--foto']}>
+          <div class="prose">
+            <h2>{b.title}</h2>
+            <Fragment set:html={b.text} />
+            {i === 0 && <p><a class="btn btn--primary" href="/contact/">Contact opnemen</a></p>}
+          </div>
+          {b.image && <Picture src={b.image.src} alt={b.image.alt} class="blok__foto" formats={['avif', 'webp']} />}
+        </div>
+        {b.gallery.length > 0 && <div class="blok__galerij"><Gallery images={b.gallery} /></div>}
+      </div>
+    </section>
+  ))}
+
+  <section class="slot">
+    <Picture src={laan} alt="" class="slot__foto" formats={['avif', 'webp']} />
+    <div class="container container--narrow stack">
+      <h2>{cta}</h2>
+      <p class="slot__knoppen">
+        <a class="btn btn--primary" href="/contact/">Contact</a>
+        <a class="btn btn--outline" href="/over/">Over ons</a>
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .blok--zand { background: var(--color-zand); }
+  .blok--mint { background: var(--color-mint); }
+  .blok--salie { background: var(--color-salie); }
+  .blok--grijs { background: var(--color-grijs); }
+  .blok--salie :global(.prose a:not(.btn)) { color: var(--color-text); }
+  .blok { padding-block: var(--space-xl); }
+  .blok .btn { color: var(--color-accent-contrast); }
+  .blok__rij .prose { max-width: 48rem; }
+  .blok__rij--foto { display: grid; grid-template-columns: 1.3fr 1fr; gap: var(--space-xl); align-items: center; }
+  .blok :global(.blok__foto) { margin-inline: auto; max-height: 30rem; width: auto; border-radius: var(--radius-l); }
+  .blok :global(.prose li > p) { margin-top: 0.35em; }
+  .blok :global(.prose li + li) { margin-top: 1em; }
+  .blok__galerij { margin-top: var(--space-l); }
+  .slot { position: relative; isolation: isolate; padding-block: var(--space-section); color: var(--color-primary-contrast); text-align: center; }
+  .slot::before { content: ''; position: absolute; inset: 0; z-index: -1; background: var(--overlay-donker); }
+  .slot :global(.slot__foto) { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+  .slot__knoppen { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-s); }
+  @media (max-width: 860px) { .blok__rij--foto { grid-template-columns: 1fr; gap: var(--space-l); } }
+</style>
